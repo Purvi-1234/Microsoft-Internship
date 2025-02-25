@@ -1,0 +1,6 @@
+# Ignore virtual environment & large files
+myenv/
+*.dll
+*.pyd
+*.lib
+__pycache__/
