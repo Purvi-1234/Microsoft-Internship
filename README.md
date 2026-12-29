@@ -1,3 +1,3 @@
-#AI Internship Microoft and Edunet Foundation
+#AI Internship Microsoft and Edunet Foundation
 Project : Healthcare Chatbot 
 
